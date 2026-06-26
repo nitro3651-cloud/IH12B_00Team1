@@ -1,0 +1,1 @@
+aiueo success Gitの練習用
